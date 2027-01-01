@@ -12,7 +12,7 @@
   <a href="mailto:mestrypradumana1999@gmail.com"><img src="https://img.shields.io/badge/EMAIL-161B22?style=for-the-badge&logo=gmail&logoColor=F5C518" alt="Email" /></a>
 </p>
 
-<h3 align="center"><em>"When the numbers stop making sense — maybe your company needs a saviour."</em></h3>
+<h4 align="center">Most teams don't have a data problem — they have a signal problem.<br/><em>I clear the noise, automate the boring parts, and build dashboards that actually tell the truth.</em></h4>
 
 <p align="center">
   <img src="./assets/night-owl-terminal-v4.png" width="100%" alt="The Night Owl Terminal Dossier" />
