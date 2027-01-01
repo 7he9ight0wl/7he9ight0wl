@@ -1,7 +1,7 @@
 <!-- Clickable 3D Rotating Knight Owl Hologram -> Opens Live 3D Portfolio -->
 <p align="center">
   <a href="https://7he9ight0wl.github.io/Me/">
-    <img src="./assets/night-owl-3d.gif" width="100%" alt="Pradumana D Mestry — The Night Owl 3D Hologram" />
+    <img src="./assets/night-owl-3d-v4.gif" width="100%" alt="Pradumana D Mestry — The Night Owl 3D Hologram" />
   </a>
 </p>
 
@@ -15,7 +15,7 @@
 <h3 align="center"><em>"When the numbers stop making sense — maybe your company needs a saviour."</em></h3>
 
 <p align="center">
-  <img src="./assets/night-owl-terminal.svg" width="100%" alt="The Night Owl Terminal Dossier" />
+  <img src="./assets/night-owl-terminal-v4.png" width="100%" alt="The Night Owl Terminal Dossier" />
 </p>
 
 <!-- Borderless 2x2 Bento Case Files -->
