@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 108" width="580" height="108">
+  <rect x="1" y="1" width="578" height="106" rx="12" fill="#0b0d10" stroke="#3b3110" stroke-width="1.5"/>
+  <path d="M1,20 L1,12 Q1,1 12,1 L26,1" fill="none" stroke="#f5c518" stroke-width="2"/>
+  <text x="22" y="31" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#f5c518" letter-spacing="1.4">LIVE DEMO 02</text>
+  <rect x="480" y="15" width="78" height="20" rx="10" fill="#161b22" stroke="#22c55e" stroke-opacity="0.7" stroke-width="1"/>
+  <text x="519" y="29" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700" fill="#22c55e">LIVE</text>
+  <text x="22" y="59" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="800" fill="#f9fafb">Ochi Clone (Dark)</text>
+  <text x="22" y="81" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12" fill="#cbd5e1">Animation-rich agency landing page built in React + Vite.</text>
+  <text x="558" y="81" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#f5c518">VERCEL · OPEN →</text>
+</svg>
