@@ -1,38 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 156" width="820" height="156">
-  <rect x="1" y="1" width="818" height="154" rx="12" fill="#0b0d10" stroke="#3b3110" stroke-width="1.5"/>
-  <path d="M1,22 L1,12 Q1,1 12,1 L28,1" fill="none" stroke="#f5c518" stroke-width="2"/>
-  <path d="M819,134 L819,144 Q819,155 808,155 L792,155" fill="none" stroke="#f5c518" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 154" width="1200" height="154">
+  <defs>
+    <clipPath id="barClip"><rect x="248" y="113" width="520" height="11" rx="5.5"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="1198" height="152" rx="14" fill="#0b0d10" stroke="#3b3110" stroke-width="1.5"/>
+  <path d="M1,24 L1,14 Q1,1 14,1 L32,1" fill="none" stroke="#f5c518" stroke-width="2.2"/>
+  <path d="M1199,130 L1199,140 Q1199,153 1186,153 L1168,153" fill="none" stroke="#f5c518" stroke-width="2.2"/>
 
-  <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="700" fill="#f5c518" letter-spacing="1.8">THE NIGHT OWL // REPO TELEMETRY (7HE9IGHT0WL)</text>
-  <line x1="28" y1="45" x2="792" y2="45" stroke="#2c240d" stroke-width="1"/>
+  <text x="28" y="34" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#f5c518" letter-spacing="1.8">// TELEMETRY  ·  7HE9IGHT0WL</text>
+  <text x="1172" y="34" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#9ca3af">CERTIFICATIONS: MERN (Coding Ninjas '24) · Accenture Forage · Power BI ('25)</text>
+  <line x1="28" y1="45" x2="1172" y2="45" stroke="#2c240d" stroke-width="1"/>
 
-  <!-- 4 Verified KPI Tiles -->
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
-    <text x="28" y="79" font-size="28" font-weight="800" fill="#f5c518">14</text>
-    <text x="28" y="98" font-size="11.5" fill="#9ca3af">Public Repositories</text>
+    <text x="28" y="80" font-size="30" font-weight="800" fill="#f5c518">14</text>
+    <text x="28" y="99" font-size="12" fill="#9ca3af">Public Repositories</text>
 
-    <text x="200" y="79" font-size="28" font-weight="800" fill="#e5e7eb">Jun 2023</text>
-    <text x="200" y="98" font-size="11.5" fill="#9ca3af">On GitHub Since</text>
+    <text x="280" y="80" font-size="30" font-weight="800" fill="#e5e7eb">Jun 2023</text>
+    <text x="280" y="99" font-size="12" fill="#9ca3af">On GitHub Since</text>
 
-    <text x="385" y="79" font-size="28" font-weight="800" fill="#f5c518">Rust</text>
-    <text x="385" y="98" font-size="11.5" fill="#9ca3af">MANTHAN (Private)</text>
+    <text x="580" y="80" font-size="30" font-weight="800" fill="#f5c518">Rust</text>
+    <text x="580" y="99" font-size="12" fill="#9ca3af">MANTHAN (Private)</text>
 
-    <text x="585" y="79" font-size="28" font-weight="800" fill="#e5e7eb">₹15.55 Cr</text>
-    <text x="585" y="98" font-size="11.5" fill="#9ca3af">Analyzed in indē wild</text>
+    <text x="880" y="80" font-size="30" font-weight="800" fill="#e5e7eb">₹15.55 Cr</text>
+    <text x="880" y="99" font-size="12" fill="#9ca3af">Analyzed in indē wild</text>
   </g>
 
-  <!-- Public Repos Language Bar (JS 7, HTML 2, Java 1, TS 1 = 11 typed repos) -->
-  <text x="28" y="124" font-family="ui-monospace, monospace" font-size="10.5" fill="#9ca3af" letter-spacing="0.8">PUBLIC REPO LANGUAGES:</text>
-  <rect x="200" y="114" width="380" height="10" rx="5" fill="#161b22"/>
-  <rect x="200" y="114" width="242" height="10" rx="5" fill="#f5c518"/>
-  <rect x="442" y="114" width="69" height="10" fill="#d97706"/>
-  <rect x="511" y="114" width="34" height="10" fill="#9ca3af"/>
-  <rect x="545" y="114" width="35" height="10" rx="5" fill="#60a5fa"/>
-
-  <g font-family="ui-monospace, monospace" font-size="10.5" fill="#d1d5db">
-    <circle cx="206" cy="139" r="3.5" fill="#f5c518"/><text x="215" y="143">JavaScript (7)</text>
-    <circle cx="330" cy="139" r="3.5" fill="#d97706"/><text x="339" y="143">HTML (2)</text>
-    <circle cx="420" cy="139" r="3.5" fill="#9ca3af"/><text x="429" y="143">Java (1)</text>
-    <circle cx="505" cy="139" r="3.5" fill="#60a5fa"/><text x="514" y="143">TypeScript (1)</text>
+  <text x="28" y="123" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#9ca3af" letter-spacing="0.8">PUBLIC REPO LANGUAGES:</text>
+  <g clip-path="url(#barClip)">
+    <rect x="248" y="113" width="331" height="11" fill="#f5c518"/>
+    <rect x="579" y="113" width="95" height="11" fill="#d97706"/>
+    <rect x="674" y="113" width="47" height="11" fill="#9ca3af"/>
+    <rect x="721" y="113" width="47" height="11" fill="#60a5fa"/>
+  </g>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#d1d5db">
+    <circle cx="804" cy="119" r="4" fill="#f5c518"/><text x="814" y="123">JS (7)</text>
+    <circle cx="892" cy="119" r="4" fill="#d97706"/><text x="902" y="123">HTML (2)</text>
+    <circle cx="998" cy="119" r="4" fill="#9ca3af"/><text x="1008" y="123">Java (1)</text>
+    <circle cx="1098" cy="119" r="4" fill="#60a5fa"/><text x="1108" y="123">TS (1)</text>
   </g>
 </svg>
