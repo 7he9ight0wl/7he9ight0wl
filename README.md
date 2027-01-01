@@ -1,14 +1,14 @@
-<!-- Gotham Header Banner -->
+<!-- Self-Hosted Gotham City & Bat-Signal Header SVG (zero external 503s) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0d10,55:161b22,100:2e2608&height=190&section=header&text=PRADUMANA%20D%20MESTRY&fontSize=38&fontColor=f5c518&animation=fadeIn&fontAlignY=38&desc=Data%20%26%20Quality%20Analyst%20%C2%B7%20Python%20%C2%B7%20Rust%20%C2%B7%20BI%20Dashboards&descAlignY=60&descSize=16&descColor=e5e7eb" width="100%" alt="Pradumana D Mestry — Gotham Theme Banner" />
+  <img src="./assets/batman-header.svg" width="100%" alt="Pradumana D Mestry — Gotham Batcomputer Banner" />
 </p>
 
 <!-- Bat-Signal Emblem Divider -->
 <p align="center">
-  <img src="./assets/bat-emblem.svg" width="520" alt="Bat Signal Emblem" />
+  <img src="./assets/bat-emblem.svg" width="460" alt="Bat-Signal Emblem" />
 </p>
 
-<!-- Batcomputer Typing Terminal -->
+<!-- Batcomputer Typing Terminal (verified HTTP 200) -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=1000&color=F5C518&center=true&vCenter=true&width=680&lines=%3E+Batcomputer+online+%2F%2F+Turning+raw+data+into+decisions.;%3E+Power+BI+%C2%B7+Looker+Studio+%C2%B7+Excel+%C2%B7+Python;%3E+Rust+%C2%B7+Data+Auditing+%C2%B7+Local+LLMs" alt="Batcomputer Terminal" />
 </p>
@@ -24,7 +24,7 @@
   <a href="mailto:mestrypradumana1999@gmail.com">
     <img src="https://img.shields.io/badge/CONTACT-161B22?style=for-the-badge&logo=gmail&logoColor=F5C518" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/GOTHAM%20%2F%20MUMBAI-161B22?style=for-the-badge&logo=googlemaps&logoColor=F5C518" alt="Location" />
+  <img src="https://img.shields.io/badge/MUMBAI%2C%20IN-161B22?style=for-the-badge&logo=googlemaps&logoColor=F5C518" alt="Location" />
 </p>
 
 ---
@@ -49,12 +49,13 @@
 | **Sales & Resource Dashboard — SN Corp** | `Power BI` · `Power Query` | Interactive BI dashboard cutting manual reporting effort by **~70%** with dynamic slicers for regional & team-level drill-downs. | [View Repo →](https://github.com/7he9ight0wl/sales-dashboard-powerbi) |
 | **Audio Quality Analyzer** | `Python` · `DSP` · `Flask` · `Ollama` | Objective `0–100` audio scoring tool (loudness, clipping, SNR, spectral features) shipped as CLI + Flask app with optional offline-safe local LLM summaries. | [Portfolio →](https://7he9ight0wl.github.io/Me/#work) |
 
+<!-- Self-Hosted Repo Cards (never 503!) -->
 <p align="center">
   <a href="https://github.com/7he9ight0wl/sales-dashboard-powerbi">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=7he9ight0wl&repo=sales-dashboard-powerbi&bg_color=0b0d10&title_color=f5c518&icon_color=f5c518&text_color=e5e7eb&border_color=3b3110" width="48%" alt="Sales Dashboard Repo" />
+    <img src="./assets/card-sales-dashboard.svg" width="48%" alt="Sales Dashboard Repo" />
   </a>
-  <a href="https://github.com/7he9ight0wl/Me">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=7he9ight0wl&repo=Me&bg_color=0b0d10&title_color=f5c518&icon_color=f5c518&text_color=e5e7eb&border_color=3b3110" width="48%" alt="Portfolio Repo" />
+  <a href="https://7he9ight0wl.github.io/Me/">
+    <img src="./assets/card-portfolio.svg" width="48%" alt="Portfolio Repo" />
   </a>
 </p>
 
@@ -81,20 +82,17 @@
 
 ### `// TELEMETRY`
 
+<!-- Self-Hosted Live-Pulled Batcomputer Stats Card -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=7he9ight0wl&show_icons=true&include_all_commits=true&count_private=true&bg_color=0b0d10&title_color=f5c518&icon_color=f5c518&text_color=e5e7eb&border_color=3b3110" width="49%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=7he9ight0wl&layout=compact&count_private=true&bg_color=0b0d10&title_color=f5c518&text_color=e5e7eb&border_color=3b3110" width="47%" alt="Top Languages" />
+  <img src="./assets/batman-stats.svg" width="96%" alt="Batcomputer Repo Telemetry" />
 </p>
 
+<!-- Live Streak Stats (verified HTTP 200) -->
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=7he9ight0wl&background=0b0d10&border=3b3110&stroke=3b3110&ring=f5c518&fire=f5c518&currStreakNum=ffffff&sideNums=e5e7eb&currStreakLabel=f5c518&sideLabels=e5e7eb&dates=9ca3af" width="70%" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=7he9ight0wl&background=0b0d10&border=3b3110&stroke=3b3110&ring=f5c518&fire=f5c518&currStreakNum=ffffff&sideNums=e5e7eb&currStreakLabel=f5c518&sideLabels=e5e7eb&dates=9ca3af" width="76%" alt="GitHub Streak" />
 </p>
 
+<!-- Self-Hosted Gotham Footer SVG -->
 <p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=7he9ight0wl&icon=0&color=f5c518" alt="Profile Views" />
-</p>
-
-<!-- Gotham Footer Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2e2608,45:161b22,100:0b0d10&height=100&section=footer" width="100%" alt="Gotham Footer Banner" />
+  <img src="./assets/batman-footer.svg" width="100%" alt="Gotham Footer Banner" />
 </p>
