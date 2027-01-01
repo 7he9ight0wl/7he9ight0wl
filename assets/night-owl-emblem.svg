@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 124" width="800" height="124">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b0d10" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#f5c518" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#f5c518" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#f5c518" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0b0d10" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f5c518" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#f5c518" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0b0d10" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Subtle Moonlight Halo -->
+  <ellipse cx="400" cy="62" rx="115" ry="54" fill="url(#moonGlow)"/>
+
+  <!-- Gold Hairline Horizon Dividers -->
+  <line x1="40" y1="62" x2="292" y2="62" stroke="url(#divGrad)" stroke-width="1.5"/>
+  <line x1="508" y1="62" x2="760" y2="62" stroke="url(#divGrad)" stroke-width="1.5"/>
+
+  <!-- Shielded Oval Crest Frame -->
+  <ellipse cx="400" cy="62" rx="92" ry="44" fill="#0b0d10" stroke="#f5c518" stroke-width="2.2"/>
+  <ellipse cx="400" cy="62" rx="85" ry="37" fill="none" stroke="#f5c518" stroke-width="0.7" stroke-opacity="0.45"/>
+
+  <!-- Spread Vigilante Owl Wings + Head Crest -->
+  <path fill="#f5c518" d="
+    M 400 88
+    L 391 74
+    L 382 80
+    C 377 72, 369 68, 358 72
+    C 353 63, 342 60, 326 63
+    C 334 49, 346 42, 361 40
+    C 372 39, 381 42, 387 47
+    L 382 32
+    L 395 40
+    L 400 37
+    L 405 40
+    L 418 32
+    L 413 47
+    C 419 42, 428 39, 439 40
+    C 454 42, 466 49, 474 63
+    C 458 60, 447 63, 442 72
+    C 431 68, 423 72, 418 80
+    L 409 74
+    Z
+  "/>
+
+  <!-- Fierce Piercing Owl Eyes & Geometric Beak Cutout -->
+  <polygon points="389,52 397,56 389,58" fill="#0b0d10"/>
+  <polygon points="411,52 403,56 411,58" fill="#0b0d10"/>
+  <polygon points="400,57 396.5,63 400,67 403.5,63" fill="#0b0d10"/>
+</svg>
