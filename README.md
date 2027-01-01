@@ -1,16 +1,16 @@
-<!-- Self-Hosted Gotham City & Bat-Signal Header SVG (zero external 503s) -->
+<!-- Self-Hosted The Night Owl Header SVG -->
 <p align="center">
-  <img src="./assets/batman-header.svg" width="100%" alt="Pradumana D Mestry — Gotham Batcomputer Banner" />
+  <img src="./assets/night-owl-header.svg" width="100%" alt="Pradumana D Mestry — The Night Owl Banner" />
 </p>
 
-<!-- Bat-Signal Emblem Divider -->
+<!-- Night Owl Crest Divider -->
 <p align="center">
-  <img src="./assets/bat-emblem.svg" width="460" alt="Bat-Signal Emblem" />
+  <img src="./assets/night-owl-emblem.svg" width="460" alt="The Night Owl Emblem" />
 </p>
 
-<!-- Batcomputer Typing Terminal (verified HTTP 200) -->
+<!-- Night Owl Typing Terminal (verified HTTP 200) -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=1000&color=F5C518&center=true&vCenter=true&width=680&lines=%3E+Batcomputer+online+%2F%2F+Turning+raw+data+into+decisions.;%3E+Power+BI+%C2%B7+Looker+Studio+%C2%B7+Excel+%C2%B7+Python;%3E+Rust+%C2%B7+Data+Auditing+%C2%B7+Local+LLMs" alt="Batcomputer Terminal" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=1000&color=F5C518&center=true&vCenter=true&width=680&lines=%3E+The+Night+Owl+online+%2F%2F+Turning+raw+data+into+decisions.;%3E+Power+BI+%C2%B7+Looker+Studio+%C2%B7+Excel+%C2%B7+Python;%3E+Rust+%C2%B7+Data+Auditing+%C2%B7+Local+LLMs" alt="The Night Owl Terminal" />
 </p>
 
 <!-- Quick Action Buttons -->
@@ -31,25 +31,25 @@
 
 ### `// DOSSIER`
 
-> *"It's not who I am underneath, but what I build with data that defines me."*
+> *"Sharp vision in the dark — turning noisy data into clear decisions."*
 
 - **Current Role:** Quality Analyst at **Peroptyx** — auditing high-volume search & audio datasets against detailed multi-criteria quality rubrics.
-- **Previous Missions:** Data Analyst at **Lloyd Insulations Limited** (`~50%` faster Excel & SAP MM reporting) & Marketing Analyst at **H-Welore Sales** (`+35%` pipeline visibility, `-40%` proposal prep time).
-- **In The Batcave:** Building **BI dashboards**, reporting automation, and **MANTHAN** — an autonomous QA worker migrated from Python to **Rust**.
+- **Previous Roles:** Data Analyst at **Lloyd Insulations Limited** (`~50%` faster Excel & SAP MM reporting) & Marketing Analyst at **H-Welore Sales** (`+35%` pipeline visibility, `-40%` proposal prep time).
+- **Building:** **BI dashboards**, reporting automation, and **MANTHAN** — an autonomous QA worker migrated from Python to **Rust**.
 - **Base:** B.E. Mechanical Engineering — **University of Mumbai (2022)** | Open to **Data / BI / MIS / QA Analyst** roles (**Mumbai / MMR** or **Remote India**).
 
 ---
 
 ### `// CASE FILES`
 
-| Project | Stack | Mission Brief | Status |
+| Project | Stack | Brief | Status |
 | :--- | :--- | :--- | :--- |
 | **indē wild — Growth & Performance Dashboard** | `Looker Studio` · `Python` | 5-page BI dashboard over **96,455 orders (₹15.55 Cr)** & 365-day ad spend; pre-aggregated date blends, 12 spend-outage audits (ROAS `6.42× → 4.00×–4.03×`), Kitagawa RTO decomposition (`+3.03 pp`). | [Live Dashboard →](https://datastudio.google.com/reporting/4f04dee8-ddd3-4244-b490-c1afe3738b02) |
 | **MANTHAN** *(Autonomous QA Worker)* | `Rust` · `Python` | *Mapping, Assessment & Navigation Task-Handling Autonomous Node* — Python → **Rust** worker engine automating map/geospatial QA, geometry/pin verification & structured rationale generation. | *Private repository* |
 | **Sales & Resource Dashboard — SN Corp** | `Power BI` · `Power Query` | Interactive BI dashboard cutting manual reporting effort by **~70%** with dynamic slicers for regional & team-level drill-downs. | [View Repo →](https://github.com/7he9ight0wl/sales-dashboard-powerbi) |
 | **Audio Quality Analyzer** | `Python` · `DSP` · `Flask` · `Ollama` | Objective `0–100` audio scoring tool (loudness, clipping, SNR, spectral features) shipped as CLI + Flask app with optional offline-safe local LLM summaries. | [Portfolio →](https://7he9ight0wl.github.io/Me/#work) |
 
-<!-- Self-Hosted Repo Cards (never 503!) -->
+<!-- Self-Hosted Repo Cards -->
 <p align="center">
   <a href="https://github.com/7he9ight0wl/sales-dashboard-powerbi">
     <img src="./assets/card-sales-dashboard.svg" width="48%" alt="Sales Dashboard Repo" />
@@ -61,9 +61,9 @@
 
 ---
 
-### `// UTILITY BELT`
+### `// ARSENAL`
 
-| Arsenal | Gadgets & Tools |
+| Category | Tools & Technologies |
 | :--- | :--- |
 | **BI & Reporting** | ![Power BI](https://img.shields.io/badge/Power%20BI-0B0D10?style=flat-square&logo=powerbi&logoColor=F5C518) ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-0B0D10?style=flat-square&logo=looker&logoColor=F5C518) ![DAX](https://img.shields.io/badge/DAX-0B0D10?style=flat-square&logoColor=F5C518) ![Power Query](https://img.shields.io/badge/Power%20Query-0B0D10?style=flat-square&logoColor=F5C518) ![Excel](https://img.shields.io/badge/Advanced%20Excel-0B0D10?style=flat-square&logo=microsoftexcel&logoColor=F5C518) ![SAP MM](https://img.shields.io/badge/SAP%20MM-0B0D10?style=flat-square&logo=sap&logoColor=F5C518) |
 | **Languages & Automation** | ![Python](https://img.shields.io/badge/Python-0B0D10?style=flat-square&logo=python&logoColor=F5C518) ![Rust](https://img.shields.io/badge/Rust-0B0D10?style=flat-square&logo=rust&logoColor=F5C518) ![Pandas](https://img.shields.io/badge/Pandas-0B0D10?style=flat-square&logo=pandas&logoColor=F5C518) ![NumPy](https://img.shields.io/badge/NumPy-0B0D10?style=flat-square&logo=numpy&logoColor=F5C518) ![Selenium](https://img.shields.io/badge/Selenium-0B0D10?style=flat-square&logo=selenium&logoColor=F5C518) ![Flask](https://img.shields.io/badge/Flask-0B0D10?style=flat-square&logo=flask&logoColor=F5C518) ![VBA](https://img.shields.io/badge/VBA%20%2F%20Macros-0B0D10?style=flat-square&logoColor=F5C518) ![Git](https://img.shields.io/badge/Git-0B0D10?style=flat-square&logo=git&logoColor=F5C518) |
@@ -82,9 +82,9 @@
 
 ### `// TELEMETRY`
 
-<!-- Self-Hosted Live-Pulled Batcomputer Stats Card -->
+<!-- Self-Hosted Live-Pulled Telemetry SVG -->
 <p align="center">
-  <img src="./assets/batman-stats.svg" width="96%" alt="Batcomputer Repo Telemetry" />
+  <img src="./assets/night-owl-stats.svg" width="96%" alt="The Night Owl Repo Telemetry" />
 </p>
 
 <!-- Live Streak Stats (verified HTTP 200) -->
@@ -92,7 +92,7 @@
   <img src="https://streak-stats.demolab.com/?user=7he9ight0wl&background=0b0d10&border=3b3110&stroke=3b3110&ring=f5c518&fire=f5c518&currStreakNum=ffffff&sideNums=e5e7eb&currStreakLabel=f5c518&sideLabels=e5e7eb&dates=9ca3af" width="76%" alt="GitHub Streak" />
 </p>
 
-<!-- Self-Hosted Gotham Footer SVG -->
+<!-- Self-Hosted Footer SVG -->
 <p align="center">
-  <img src="./assets/batman-footer.svg" width="100%" alt="Gotham Footer Banner" />
+  <img src="./assets/night-owl-footer.svg" width="100%" alt="Footer Banner" />
 </p>
