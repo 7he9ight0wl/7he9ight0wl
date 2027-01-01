@@ -20,12 +20,12 @@
 
 <!-- Borderless 2x2 Bento Case Files -->
 <p align="center">
-  <a href="https://datastudio.google.com/reporting/4f04dee8-ddd3-4244-b490-c1afe3738b02"><img src="./assets/case-indewild.svg" width="49%" alt="indē wild Growth BI Dashboard" /></a>
-  <img src="./assets/case-manthan.svg" width="49%" alt="MANTHAN Autonomous QA Worker" />
+  <a href="https://datastudio.google.com/reporting/4f04dee8-ddd3-4244-b490-c1afe3738b02"><img src="./assets/case-indewild.svg?v=5" width="49%" alt="indē wild Growth BI Dashboard" /></a>
+  <img src="./assets/case-manthan.svg?v=5" width="49%" alt="MANTHAN Autonomous QA Worker" />
 </p>
 <p align="center">
-  <a href="https://github.com/7he9ight0wl/sales-dashboard-powerbi"><img src="./assets/case-sncorp.svg" width="49%" alt="SN Corp Sales Dashboard" /></a>
-  <a href="https://7he9ight0wl.github.io/Me/#work"><img src="./assets/case-audio.svg" width="49%" alt="Audio Quality Analyzer" /></a>
+  <a href="https://github.com/7he9ight0wl/sales-dashboard-powerbi"><img src="./assets/case-sncorp.svg?v=5" width="49%" alt="SN Corp Sales Dashboard" /></a>
+  <a href="https://drive.google.com/drive/folders/1gWPzIKUwoSO4eLrlh9x0_KW2A-d_MnlF?usp=drive_link"><img src="./assets/case-audio.svg?v=5" width="49%" alt="Audio Quality Analyzer" /></a>
 </p>
 
 <!-- Clickable Live Looker Studio Dashboard Showcase (Pages 1, 3 & 5!) -->
