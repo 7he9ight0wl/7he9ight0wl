@@ -28,7 +28,7 @@
 
 - **Currently:** Quality Analyst at **Peroptyx** — auditing high-volume search & audio datasets against detailed multi-criteria quality rubrics.
 - **Previously:** Data Analyst at **Lloyd Insulations Limited** (`~50%` faster Excel & SAP MM reporting) & Marketing Analyst at **H-Welore Sales** (`+35%` pipeline visibility, `-40%` proposal prep time).
-- **Building:** BI dashboards, automated reporting pipelines, and **MANTHAN** — an autonomous geospatial QA worker migrating from Python to **Rust**.
+- **Building:** BI dashboards, automated reporting pipelines, and **MANTHAN** — an autonomous QA worker migrating from Python to **Rust**.
 - **Education:** B.E. Mechanical Engineering — **University of Mumbai (2022)** | Open to **Data / BI / MIS / QA Analyst** roles (**Mumbai / MMR** or **Remote India**).
 
 ---
@@ -38,7 +38,7 @@
 | Project | Stack | Highlights | Link |
 | :--- | :--- | :--- | :--- |
 | **indē wild — Growth & Performance Dashboard** | `Looker Studio` · `Python` | 5-page BI dashboard over **96,455 orders (₹15.55 Cr)** & 365-day ad spend; pre-aggregated date blends, 12 spend-outage audits (ROAS `6.42× → 4.00×–4.03×`), Kitagawa RTO decomposition (`+3.03 pp`). | [Live Dashboard →](https://datastudio.google.com/reporting/4f04dee8-ddd3-4244-b490-c1afe3738b02) |
-| **MANTHAN** *(Geospatial QA Worker)* | `Rust` · `Python` | *Mapping, Assessment & Navigation Task-Handling Autonomous Node* — Python → Rust worker engine automating map/geospatial QA, geometry/pin verification & structured rationale generation. | *Repo coming soon* |
+| **MANTHAN** *(Autonomous QA Worker)* | `Rust` · `Python` | *Mapping, Assessment & Navigation Task-Handling Autonomous Node* — Python → Rust worker engine automating map/geospatial QA, geometry/pin verification & structured rationale generation. | *Repo coming soon* |
 | **Sales & Resource Dashboard — SN Corp** | `Power BI` · `Power Query` | Interactive BI dashboard cutting manual reporting effort by **~70%** with dynamic slicers for regional & team-level drill-downs. | [View Repo →](https://github.com/7he9ight0wl/sales-dashboard-powerbi) |
 | **Audio Quality Analyzer** | `Python` · `DSP` · `Flask` · `Ollama` | Objective `0–100` audio scoring tool (loudness, clipping, SNR, spectral features) shipped as CLI + Flask app with optional offline-safe local LLM summaries. | [Portfolio →](https://7he9ight0wl.github.io/Me/#work) |
 
