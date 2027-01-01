@@ -20,6 +20,8 @@
   </a>
 </p>
 
+<h3 align="center"><em>"When the numbers stop making sense — maybe your company needs a saviour."</em></h3>
+
 <p align="center">
   <img src="./assets/night-owl-terminal.svg" width="100%" alt="The Night Owl Terminal Dossier" />
 </p>
